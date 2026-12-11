@@ -15,8 +15,10 @@ Q(next) = T ⊕ Q   (Q(next) = Q if T = 0, Q(next) = Q' if T = 1)
 <img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/65034a51-5642-46ac-940a-f7ee975cea9c" />
 
 ## Design / RTL Program
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/f979d8bd-0486-4759-930b-19bc6d45b814" />
 
 ## Testbench Program
+<img width="1913" height="1060" alt="image" src="https://github.com/user-attachments/assets/a0b6f190-b313-44b6-be33-3ba1f8701e1d" />
 
 
 
